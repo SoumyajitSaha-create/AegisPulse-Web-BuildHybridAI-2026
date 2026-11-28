@@ -1,0 +1,9 @@
+{
+  "name": "AegisPulse Web Command Center",
+  "description": "Offline-first emergency triage, multimodal hazard inspection, private ICE vault, and hybrid AI diagnostics companion powered by Firebase AI Logic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
