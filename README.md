@@ -1,3 +1,7 @@
+**Live Web App:** https://aegispulse-web-command-center.ai.studio  
+**Android App Code:** https://github.com/SoumyajitSaha-create/AegisPulse-BuildHybridAI-2026  
+**Hackathon:** Google #BuildHybridAI 2026 (Firebase AI Logic + Firestore + App Check)
+
 # AegisPulse Web Command Center
 
 **AegisPulse Web Command Center** is the offline-first Chrome & Web companion application to the **AegisPulse Android** emergency response app, built for Google's **#BuildHybridAI 2026** hackathon using **Firebase AI Logic** (`firebase/ai`).
